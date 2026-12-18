@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmet Bay Messenger</title>
+    <style>
+        body { font-family: sans-serif; display: flex; flex-direction: column; height: 100vh; margin: 0; }
+        #chat { flex: 1; overflow-y: scroll; padding: 20px; background: #e5ddd5; }
+        #input-area { display: flex; padding: 10px; background: #fff; }
+        #message { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+        #send { padding: 10px 20px; margin-left: 10px; background: #25d366; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div id="chat">
+        <p><strong>Sistem:</strong> Hoş geldiniz!</p>
+    </div>
+    <div id-area">
+        <input type="text" id="message" placeholder="Mesajınızı yazın...">
+        <button id="send">Gönder</button>
+    </div>
+</body>
+</html>
